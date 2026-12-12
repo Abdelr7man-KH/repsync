@@ -1,0 +1,25 @@
+# Build & generated artifacts
+.dart_tool/
+.flutter-plugins-dependencies
+build/
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# IDE & local config
+.idea/
+*.iml
+android/local.properties
+.env
+*.env
+*.json
+android/app/google-services.json
+lib/firebase_options.dart
+firebase.json
+# Signing keys & key properties
+*.jks
+*.keystore
+*.p12
+*.key
+android/key.properties
+key.properties
